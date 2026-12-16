@@ -4,44 +4,44 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Portfólio de Alcindo Gomes Neto: Segurança Cibernética, SOC/Blue Team, GRC, Pentest, Redes B2B, Infraestrutura e Automação.">
-<title>Alcindo Gomes Neto | Cybersecurity, Network &amp; IT Portfolio</title>
+<title>Alcindo Gomes Neto | Segurança Cibernética, Redes &amp; TI</title>
 
 <style>
 :root{
---bg:#070d19;
---surface:#0d1629;
---card:#050b16;
---card-hover:#0a1324;
---text:#e2e8f0;
+--bg:#060c18;
+--surface:#0c1526;
+--card:#091120;
+--card-hover:#0e1a30;
+--text:#e6edf7;
 --muted:#94a3b8;
 --accent:#38bdf8;
---accent-2:#22d3ee;
---accent-soft:rgba(56,189,248,0.12);
---border:rgba(56,189,248,0.22);
---border-strong:rgba(56,189,248,0.48);
---terminal:#020617;
+--accent-2:#0ea5e9;
+--accent-soft:rgba(56,189,248,0.11);
+--border:rgba(148,163,184,0.16);
+--border-accent:rgba(56,189,248,0.42);
+--terminal:#030712;
 --terminal-text:#34d399;
---nav-bg:rgba(7,13,25,0.88);
---shadow:0 12px 32px rgba(0,0,0,0.45);
+--nav-bg:rgba(6,12,24,0.88);
+--shadow:0 10px 28px rgba(0,0,0,0.35);
 }
 
 @media (prefers-color-scheme: light){
 :root{
---bg:#f8fafc;
+--bg:#f4f7fb;
 --surface:#ffffff;
 --card:#ffffff;
---card-hover:#f0f9ff;
+--card-hover:#f0f7ff;
 --text:#0f172a;
 --muted:#475569;
 --accent:#0284c7;
 --accent-2:#0369a1;
---accent-soft:rgba(2,132,199,0.1);
---border:rgba(2,132,199,0.18);
---border-strong:rgba(2,132,199,0.45);
+--accent-soft:rgba(2,132,199,0.09);
+--border:rgba(15,23,42,0.12);
+--border-accent:rgba(2,132,199,0.38);
 --terminal:#0f172a;
 --terminal-text:#34d399;
---nav-bg:rgba(248,250,252,0.92);
---shadow:0 10px 26px rgba(15,23,42,0.08);
+--nav-bg:rgba(244,247,251,0.92);
+--shadow:0 8px 22px rgba(15,23,42,0.06);
 }
 }
 
@@ -60,24 +60,18 @@ overflow-x:hidden;
 body::before{
 content:"";
 position:fixed;
-inset:-25%;
-width:150%;
-height:150%;
+inset:-20%;
+width:140%;
+height:140%;
 background:
-radial-gradient(circle at 18% 18%, rgba(56,189,248,0.16) 0%, transparent 38%),
-radial-gradient(circle at 82% 24%, rgba(34,211,238,0.12) 0%, transparent 42%),
-radial-gradient(circle at 50% 85%, rgba(14,165,233,0.12) 0%, transparent 45%);
-animation:moveBg 24s ease-in-out infinite alternate;
+radial-gradient(circle at 15% 15%, rgba(56,189,248,0.13) 0%, transparent 36%),
+radial-gradient(circle at 85% 20%, rgba(14,165,233,0.10) 0%, transparent 40%),
+radial-gradient(circle at 50% 90%, rgba(56,189,248,0.08) 0%, transparent 45%);
 z-index:-2;
 pointer-events:none;
 }
 
-@keyframes moveBg{
-0%{transform:translate(0,0) scale(1);}
-100%{transform:translate(-3%,3%) scale(1.04);}
-}
-
-/* Navbar */
+/* Navegação */
 nav{
 position:sticky;
 top:0;
@@ -100,25 +94,25 @@ flex-wrap:wrap;
 
 .brand{
 font-weight:800;
-font-size:1rem;
+font-size:0.98rem;
 color:var(--accent);
 text-decoration:none;
-letter-spacing:0.3px;
+letter-spacing:0.4px;
 }
 
 .nav-links{
 display:flex;
 flex-wrap:wrap;
-gap:16px;
+gap:18px;
 align-items:center;
-font-size:0.92rem;
+font-size:0.9rem;
 font-weight:600;
 }
 
 .nav-links a{
 color:var(--text);
 text-decoration:none;
-padding:4px 2px;
+padding:4px 0;
 border-bottom:2px solid transparent;
 transition:0.2s;
 }
@@ -132,29 +126,29 @@ border-bottom-color:var(--accent);
 header{
 max-width:1120px;
 margin:auto;
-padding:68px 20px 44px;
+padding:64px 20px 42px;
 text-align:center;
 }
 
 .hero-tag{
 display:inline-block;
-font-size:0.82rem;
+font-size:0.8rem;
 font-weight:700;
 letter-spacing:0.6px;
 text-transform:uppercase;
 color:var(--accent);
 background:var(--accent-soft);
-border:1px solid var(--border-strong);
+border:1px solid var(--border-accent);
 padding:6px 14px;
 border-radius:999px;
 margin-bottom:18px;
 }
 
 header h1{
-font-size:clamp(2.1rem, 4.5vw, 3.2rem);
+font-size:clamp(2.1rem, 4.4vw, 3.1rem);
 font-weight:800;
 line-height:1.15;
-color:var(--text);
+letter-spacing:-0.02em;
 }
 
 header h1 span{
@@ -164,12 +158,12 @@ color:var(--accent);
 header .subtitle{
 max-width:780px;
 margin:14px auto 0;
-font-size:1.12rem;
+font-size:1.1rem;
 color:var(--muted);
 }
 
 .badges{
-margin-top:24px;
+margin-top:22px;
 display:flex;
 flex-wrap:wrap;
 justify-content:center;
@@ -177,7 +171,7 @@ gap:10px;
 }
 
 .badge{
-font-size:0.86rem;
+font-size:0.84rem;
 font-weight:600;
 padding:7px 14px;
 border-radius:999px;
@@ -188,7 +182,7 @@ box-shadow:var(--shadow);
 }
 
 .hero-actions{
-margin-top:28px;
+margin-top:26px;
 display:flex;
 flex-wrap:wrap;
 justify-content:center;
@@ -205,8 +199,8 @@ font-size:0.92rem;
 font-weight:700;
 text-decoration:none;
 cursor:pointer;
-border:1px solid var(--border-strong);
-transition:0.25s;
+border:1px solid var(--border-accent);
+transition:0.22s;
 }
 
 .btn-primary{
@@ -217,12 +211,13 @@ border-color:var(--accent);
 
 .btn-primary:hover{
 transform:translateY(-2px);
-filter:brightness(1.06);
+filter:brightness(1.05);
 }
 
 .btn-ghost{
 background:var(--card);
 color:var(--text);
+border-color:var(--border);
 }
 
 .btn-ghost:hover{
@@ -231,11 +226,11 @@ color:var(--accent);
 transform:translateY(-2px);
 }
 
-/* Sections */
+/* Seções */
 section{
 max-width:1120px;
 margin:auto;
-padding:48px 20px;
+padding:44px 20px;
 }
 
 .section-header{
@@ -244,35 +239,36 @@ flex-wrap:wrap;
 align-items:baseline;
 justify-content:space-between;
 gap:12px;
-margin-bottom:24px;
+margin-bottom:22px;
 }
 
 h2{
 border-left:4px solid var(--accent);
 padding-left:14px;
-font-size:1.55rem;
+font-size:1.5rem;
 font-weight:800;
-color:var(--text);
+letter-spacing:-0.01em;
 }
 
 .section-sub{
-font-size:0.92rem;
+font-size:0.9rem;
 color:var(--muted);
 }
 
 h3{
 color:var(--accent);
-margin-bottom:10px;
-font-size:1.12rem;
+margin-bottom:8px;
+font-size:1.08rem;
 font-weight:700;
+line-height:1.35;
 }
 
-/* Filter bars */
+/* Filtros */
 .filter-bar{
 display:flex;
 flex-wrap:wrap;
 gap:8px;
-margin-bottom:24px;
+margin-bottom:22px;
 }
 
 .filter-btn{
@@ -281,7 +277,7 @@ color:var(--muted);
 border:1px solid var(--border);
 padding:8px 14px;
 border-radius:999px;
-font-size:0.86rem;
+font-size:0.85rem;
 font-weight:700;
 cursor:pointer;
 transition:0.2s;
@@ -298,7 +294,7 @@ color:#04101e;
 border-color:var(--accent);
 }
 
-/* Grids & Cards */
+/* Grades & Cards */
 .grid{
 display:grid;
 gap:22px;
@@ -311,7 +307,7 @@ padding:24px;
 border-radius:16px;
 border:1px solid var(--border);
 box-shadow:var(--shadow);
-transition:0.28s;
+transition:0.25s;
 display:flex;
 flex-direction:column;
 justify-content:space-between;
@@ -319,17 +315,17 @@ justify-content:space-between;
 
 .card:hover{
 background:var(--card-hover);
-border-color:var(--border-strong);
-transform:translateY(-4px);
+border-color:var(--border-accent);
+transform:translateY(-3px);
 }
 
 .card-body p{
 color:var(--text);
-font-size:0.96rem;
+font-size:0.95rem;
 }
 
 .card-meta{
-font-size:0.86rem;
+font-size:0.85rem;
 color:var(--muted);
 margin-bottom:10px;
 font-weight:600;
@@ -340,19 +336,20 @@ display:flex;
 align-items:flex-start;
 justify-content:space-between;
 gap:10px;
-margin-bottom:8px;
+margin-bottom:6px;
 }
 
 .pill{
 display:inline-block;
-font-size:0.75rem;
+font-size:0.74rem;
 font-weight:700;
 padding:4px 10px;
 border-radius:999px;
 background:var(--accent-soft);
 color:var(--accent);
-border:1px solid var(--border);
+border:1px solid var(--border-accent);
 white-space:nowrap;
+flex-shrink:0;
 }
 
 .tags{
@@ -363,7 +360,7 @@ margin-top:14px;
 }
 
 .tag{
-font-size:0.76rem;
+font-size:0.75rem;
 padding:4px 9px;
 border-radius:6px;
 background:var(--surface);
@@ -379,17 +376,17 @@ margin-top:8px;
 
 li{
 margin-bottom:6px;
-font-size:0.94rem;
+font-size:0.93rem;
 }
 
 .terminal{
 background:var(--terminal);
 color:var(--terminal-text);
 font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-font-size:0.82rem;
+font-size:0.81rem;
 padding:14px;
 border-radius:10px;
-margin:14px 0;
+margin:14px 0 0;
 border:1px solid var(--border);
 overflow-x:auto;
 white-space:pre-wrap;
@@ -418,10 +415,10 @@ gap:10px;
 .btn-sm{
 background:var(--accent-soft);
 color:var(--accent);
-border:1px solid var(--border-strong);
+border:1px solid var(--border-accent);
 padding:7px 12px;
 border-radius:8px;
-font-size:0.84rem;
+font-size:0.83rem;
 font-weight:700;
 cursor:pointer;
 transition:0.2s;
@@ -435,10 +432,10 @@ color:#04101e;
 .status-ok{
 font-size:0.78rem;
 font-weight:700;
-color:var(--accent);
+color:var(--muted);
 }
 
-/* Modal interativo */
+/* Modal */
 .modal-backdrop{
 position:fixed;
 inset:0;
@@ -462,10 +459,10 @@ max-height:88vh;
 overflow-y:auto;
 background:var(--surface);
 color:var(--text);
-border:1px solid var(--border-strong);
+border:1px solid var(--border-accent);
 border-radius:18px;
 padding:28px;
-box-shadow:0 24px 60px rgba(0,0,0,0.65);
+box-shadow:0 24px 60px rgba(0,0,0,0.6);
 position:relative;
 }
 
@@ -497,19 +494,19 @@ border-color:var(--accent);
 color:var(--accent);
 }
 
-.cert-preview-banner{
-background:linear-gradient(135deg, rgba(56,189,248,0.16), rgba(34,211,238,0.06));
-border:1px dashed var(--border-strong);
-border-radius:12px;
+.cert-card-box{
+background:linear-gradient(135deg, var(--accent-soft), transparent);
+border:1px solid var(--border-accent);
+border-radius:14px;
 padding:18px;
-margin:14px 0;
+margin:12px 0 16px;
 }
 
-.cert-preview-banner strong{
+.cert-card-box strong{
 display:block;
 color:var(--accent);
-font-size:1rem;
-margin-bottom:4px;
+font-size:1.02rem;
+margin-bottom:6px;
 }
 
 /* Contato */
@@ -528,12 +525,12 @@ padding:20px;
 
 .contact-item span{
 display:block;
-font-size:0.82rem;
+font-size:0.78rem;
 color:var(--muted);
 margin-bottom:6px;
 font-weight:700;
 text-transform:uppercase;
-letter-spacing:0.4px;
+letter-spacing:0.5px;
 }
 
 .contact-link{
@@ -571,11 +568,11 @@ align-items:center;
 justify-content:center;
 font-size:26px;
 text-decoration:none;
-box-shadow:0 8px 22px rgba(0,0,0,0.38);
+box-shadow:0 8px 22px rgba(0,0,0,0.35);
 transition:0.25s;
 }
 
-.whatsapp:hover{transform:scale(1.1);}
+.whatsapp:hover{transform:scale(1.08);}
 </style>
 </head>
 
@@ -586,9 +583,9 @@ transition:0.25s;
 <a class="brand" href="#topo">ALCINDO GOMES NETO</a>
 <div class="nav-links">
 <a href="#objetivo">Objetivo</a>
+<a href="#experiencia">Experiência</a>
 <a href="#habilidades">Habilidades</a>
 <a href="#projetos">Projetos</a>
-<a href="#experiencia">Experiência</a>
 <a href="#certificados">Certificados</a>
 <a href="#formacao">Formação</a>
 <a href="#contato">Contato</a>
@@ -597,9 +594,9 @@ transition:0.25s;
 </nav>
 
 <header id="topo">
-<span class="hero-tag">Portfólio Profissional • TI, Redes &amp; Segurança Cibernética</span>
+<span class="hero-tag">Segurança Cibernética • Redes B2B • Infraestrutura &amp; TI</span>
 <h1>Alcindo <span>Gomes Neto</span></h1>
-<p class="subtitle">Segurança Cibernética • Monitoramento SOC / Blue Team &amp; GRC • Redes B2B, Infraestrutura &amp; Automação</p>
+<p class="subtitle">Monitoramento SOC / Blue Team &amp; GRC • Análise de Viabilidade de Conectividade, Links &amp; CAPEX/OPEX • Suporte e Automação</p>
 
 <div class="badges">
 <span class="badge">📍 São Paulo – SP (Campo Limpo)</span>
@@ -618,19 +615,77 @@ transition:0.25s;
 <section id="objetivo">
 <div class="section-header">
 <h2>Objetivo Profissional</h2>
-<span class="section-sub">Posicionamento estratégico para recrutadores e gestores</span>
+<span class="section-sub">Foco em vagas de Segurança, Redes, Infraestrutura e Suporte</span>
 </div>
 <div class="card">
 <div class="card-body">
-<p>Atuar na área de <strong>Tecnologia da Informação</strong>, com foco em <strong>Segurança Cibernética</strong>, <strong>Monitoramento SOC / Blue Team</strong>, <strong>GRC / Análise de Riscos</strong>, <strong>Redes</strong> ou <strong>Infraestrutura e Suporte Técnico</strong>. Combino vivência prática em telecomunicações B2B, análise de viabilidade de conectividade, suporte operacional e resolução de incidentes com base sólida em redes, análise de tráfego, segurança ofensiva/defensiva e automação.</p>
+<p>Atuar na área de <strong>Tecnologia da Informação</strong>, com foco em <strong>Segurança Cibernética</strong>, <strong>Monitoramento SOC / Blue Team</strong>, <strong>GRC / Análise de Riscos</strong>, <strong>Redes</strong> ou <strong>Infraestrutura e Suporte Técnico</strong>. Uno experiência prática em telecomunicações B2B, análise de viabilidade de conectividade, suporte operacional e resolução de incidentes com base em redes, análise de tráfego, segurança ofensiva/defensiva e automação.</p>
 </div>
+</div>
+</section>
+
+<section id="experiencia">
+<div class="section-header">
+<h2>Experiência Profissional</h2>
+<span class="section-sub">Trajetória em Telecomunicações B2B e Suporte Operacional</span>
+</div>
+<div class="grid">
+
+<article class="card">
+<div class="card-body">
+<div class="card-title-row">
+<h3>Algar Telecom S/A — Analista de Suporte a Vendas I</h3>
+<span class="pill">Atual</span>
+</div>
+<div class="card-meta">Abril/2026 – Atual • Telecomunicações B2B</div>
+<ul>
+<li>Análise de viabilidade técnica para Link Dedicado e LAN-to-LAN</li>
+<li>Levantamento de infraestrutura de última milha, POPs e disponibilidade de rede</li>
+<li>Utilização de Google Earth e sistemas internos para análise de infraestrutura</li>
+<li>Identificação de inconsistências e realização de troubleshooting técnico</li>
+<li>Interface com Engenharia, Implantação e Vendas, acompanhando demandas e SLAs</li>
+<li>Validação de requisitos técnicos para RFPs, elaboração de cotações e análises de CAPEX/OPEX</li>
+</ul>
+</div>
+</article>
+
+<article class="card">
+<div class="card-body">
+<div class="card-title-row">
+<h3>Drogaria Carrefour — Atendente de Farmácia</h3>
+<span class="pill">Operação &amp; PDV</span>
+</div>
+<div class="card-meta">Fevereiro/2024 – Março/2026</div>
+<ul>
+<li>Suporte aos usuários em sistemas internos e PDV, auxiliando na resolução de falhas operacionais</li>
+<li>Registro e conferência de informações, apoiando o tratamento de incidentes e continuidade dos processos</li>
+<li>Atendimento aos usuários e operação de sistemas em ambiente de alta demanda</li>
+</ul>
+</div>
+</article>
+
+<article class="card">
+<div class="card-body">
+<div class="card-title-row">
+<h3>McDonald's — Atendente de Restaurante 190</h3>
+<span class="pill">Alta Demanda</span>
+</div>
+<div class="card-meta">Setembro/2023 – Fevereiro/2024</div>
+<ul>
+<li>Atendimento ao público e operação de sistemas de atendimento e vendas</li>
+<li>Identificação e resolução de falhas operacionais, seguindo processos e controles internos</li>
+<li>Atuação em ambiente de alta demanda, mantendo agilidade, organização e qualidade no atendimento</li>
+</ul>
+</div>
+</article>
+
 </div>
 </section>
 
 <section id="habilidades">
 <div class="section-header">
 <h2>Habilidades Técnicas &amp; Competências</h2>
-<span class="section-sub">Organizadas por frente de atuação</span>
+<span class="section-sub">Organizadas por frente técnica</span>
 </div>
 <div class="grid">
 <div class="card">
@@ -692,7 +747,7 @@ transition:0.25s;
 <section id="projetos">
 <div class="section-header">
 <h2>Projetos Técnicos</h2>
-<span class="section-sub">Clique em “Detalhes técnicos” para abrir o dossiê completo</span>
+<span class="section-sub">Filtre por categoria ou abra o dossiê técnico</span>
 </div>
 
 <div class="filter-bar" role="group" aria-label="Filtrar projetos">
@@ -711,7 +766,7 @@ transition:0.25s;
 <h3>🌐 Incident Report – ICMP Flood (DoS) | NIST CSF</h3>
 <span class="pill">SOC / NIST CSF</span>
 </div>
-<p>Análise completa de ataque de negação de serviço (DoS) sofrido por empresa de mídia digital utilizando a metodologia do NIST Cybersecurity Framework (CSF).</p>
+<p>Análise completa de ataque de negação de serviço (DoS) sofrido por empresa de mídia digital utilizando o NIST Cybersecurity Framework (CSF).</p>
 <ul>
 <li><strong>Impacto:</strong> Firewall permissivo permitiu alto volume ICMP; rede indisponível por 2h</li>
 <li><strong>Resposta:</strong> Rate limiting ICMP, ACL restritiva, VLANs, SIEM/IDS e coleta de evidências</li>
@@ -795,7 +850,7 @@ transition:0.25s;
 <div class="terminal">$ tcpdump -i eth0 port 53
 13:24:32 IP 192.51.100.15 &gt; 203.0.113.2.domain: A? yummyrecipesforme.com
 13:24:36 IP 203.0.113.2 &gt; 192.168.0.15: ICMP udp port 53 unreachable</div>
-<p><strong>Diagnóstico:</strong> Retorno <em>ICMP Port Unreachable</em> bloqueando a resolução na porta 53/UDP.</p>
+<p style="margin-top:12px;"><strong>Diagnóstico:</strong> Retorno <em>ICMP Port Unreachable</em> bloqueando a resolução na porta 53/UDP.</p>
 </div>
 <div class="card-actions">
 <span class="status-ok">Captura tcpdump</span>
@@ -901,68 +956,10 @@ transition:0.25s;
 </div>
 </section>
 
-<section id="experiencia">
-<div class="section-header">
-<h2>Experiência Profissional</h2>
-<span class="section-sub">Trajetória em Telecomunicações B2B e Suporte Operacional</span>
-</div>
-<div class="grid">
-
-<article class="card">
-<div class="card-body">
-<div class="card-title-row">
-<h3>Algar Telecom S/A — Analista de Suporte a Vendas I</h3>
-<span class="pill">Atual</span>
-</div>
-<div class="card-meta">Abril/2026 – Atual • Telecomunicações B2B</div>
-<ul>
-<li>Análise de viabilidade técnica para Link Dedicado e LAN-to-LAN</li>
-<li>Levantamento de infraestrutura de última milha, POPs e disponibilidade de rede</li>
-<li>Utilização de Google Earth e sistemas internos para análise de infraestrutura</li>
-<li>Identificação de inconsistências e realização de troubleshooting técnico</li>
-<li>Interface com Engenharia, Implantação e Vendas, acompanhando demandas e SLAs</li>
-<li>Validação de requisitos técnicos para RFPs, elaboração de cotações e análises de CAPEX/OPEX</li>
-</ul>
-</div>
-</article>
-
-<article class="card">
-<div class="card-body">
-<div class="card-title-row">
-<h3>Drogaria Carrefour — Atendente de Farmácia</h3>
-<span class="pill">Operação &amp; PDV</span>
-</div>
-<div class="card-meta">Fevereiro/2024 – Março/2026</div>
-<ul>
-<li>Suporte aos usuários em sistemas internos e PDV, auxiliando na resolução de falhas operacionais</li>
-<li>Registro e conferência de informações, apoiando o tratamento de incidentes e continuidade dos processos</li>
-<li>Atendimento aos usuários e operação de sistemas em ambiente de alta demanda</li>
-</ul>
-</div>
-</article>
-
-<article class="card">
-<div class="card-body">
-<div class="card-title-row">
-<h3>McDonald's — Atendente de Restaurante 190</h3>
-<span class="pill">Alta Demanda</span>
-</div>
-<div class="card-meta">Setembro/2023 – Fevereiro/2024</div>
-<ul>
-<li>Atendimento ao público e operação de sistemas de atendimento e vendas</li>
-<li>Identificação e resolução de falhas operacionais, seguindo processos e controles internos</li>
-<li>Atuação em ambiente de alta demanda, mantendo agilidade, organização e qualidade no atendimento</li>
-</ul>
-</div>
-</article>
-
-</div>
-</section>
-
 <section id="certificados">
 <div class="section-header">
-<h2>Certificados &amp; Capacitações (Interativos)</h2>
-<span class="section-sub">Clique em qualquer certificado para visualizar detalhes, competências e credencial</span>
+<h2>Certificados &amp; Capacitações</h2>
+<span class="section-sub">Clique em “Abrir certificado” para visualizar detalhes e competências</span>
 </div>
 
 <div class="filter-bar" role="group" aria-label="Filtrar certificados">
@@ -984,7 +981,7 @@ transition:0.25s;
 <p>Base sólida sobre ameaças digitais, conceitos de segurança de rede, defesa em camadas e panorama de cibersegurança.</p>
 </div>
 <div class="card-actions">
-<span class="status-ok">Certificação / Trilha</span>
+<span class="status-ok">Certificação</span>
 <button class="btn-sm" type="button" onclick="openCertModal('nse3')">Abrir certificado</button>
 </div>
 </div>
@@ -999,7 +996,7 @@ transition:0.25s;
 <p>Fundamentos de segurança cibernética, análise de riscos, Linux/SQL/Python aplicado à defesa, redes, SIEM e resposta a incidentes.</p>
 </div>
 <div class="card-actions">
-<span class="status-ok">Certificação / Trilha</span>
+<span class="status-ok">Certificação</span>
 <button class="btn-sm" type="button" onclick="openCertModal('google_sec')">Abrir certificado</button>
 </div>
 </div>
@@ -1100,7 +1097,7 @@ transition:0.25s;
 <section id="formacao">
 <div class="section-header">
 <h2>Formação Acadêmica &amp; Idiomas</h2>
-<span class="section-sub">Base educacional e idiomas</span>
+<span class="section-sub">Graduação em andamento e idiomas</span>
 </div>
 <div class="grid">
 <div class="card">
@@ -1128,7 +1125,7 @@ transition:0.25s;
 <section id="contato">
 <div class="section-header">
 <h2>Contato</h2>
-<span class="section-sub">Canais diretos para recrutadores e parcerias</span>
+<span class="section-sub">Canais diretos para recrutadores e oportunidades</span>
 </div>
 <div class="contact-grid">
 <div class="contact-item">
@@ -1156,13 +1153,13 @@ transition:0.25s;
 
 <a class="whatsapp" href="https://wa.me/5511976311017" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">💬</a>
 
-<!-- Modal Interativo para Projetos e Certificados -->
+<!-- Modal Interativo -->
 <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
 <div class="modal-box">
 <div class="modal-header">
 <div>
 <span class="pill" id="modal-badge">Detalhes</span>
-<h3 id="modal-title" style="margin-top:8px;font-size:1.3rem;">Título</h3>
+<h3 id="modal-title" style="margin-top:8px;font-size:1.25rem;">Título</h3>
 <div class="card-meta" id="modal-subtitle">Subtítulo</div>
 </div>
 <button class="modal-close" type="button" onclick="closeModal()" aria-label="Fechar janela">✕</button>
@@ -1243,7 +1240,7 @@ html: `
 bruteforce: {
 badge: 'Resposta a Incidentes',
 title: 'Incident Response – Ataque de Força Bruta + Malware Injection',
-subtitle: 'Investigação de comprometimento de servidor web e cadeia de impacto',
+subtitle: 'Investigação de comprometimento em servidor web e cadeia de impacto',
 html: `
 <p><strong>Contexto:</strong> Investigação de comprometimento após tentativa de acesso não autorizado em servidor web.</p>
 <ul>
@@ -1274,7 +1271,7 @@ html: `
 <div class="terminal">$ tcpdump -i eth0 port 53
 13:24:32 IP 192.51.100.15 &gt; 203.0.113.2.domain: A? yummyrecipesforme.com
 13:24:36 IP 203.0.113.2 &gt; 192.168.0.15: ICMP udp port 53 unreachable</div>
-<p><strong>Diagnóstico:</strong> Resposta <em>ICMP udp port 53 unreachable</em> indicando bloqueio/indisponibilidade do serviço na porta 53/UDP para o destino consultado.</p>
+<p style="margin-top:12px;"><strong>Diagnóstico:</strong> Resposta <em>ICMP udp port 53 unreachable</em> indicando bloqueio/indisponibilidade do serviço na porta 53/UDP para o destino consultado.</p>
 `
 },
 telecom: {
@@ -1318,4 +1315,142 @@ badge: 'Automação & Dados',
 title: 'Automação com Python & Análise de Dados',
 subtitle: 'Scripts para agilizar leitura de logs, organização de dados e rotinas operacionais',
 html: `
-<p><strong>Contexto:
+<p><strong>Contexto:</strong> Desenvolvimento de scripts e rotinas para automatizar tarefas repetitivas e ganhar precisão na manipulação de informações.</p>
+<ul>
+<li><strong>Aplicações:</strong> Leitura e filtragem automatizada de logs e dados estruturados, reduzindo esforço manual e erros operacionais.</li>
+</ul>
+`
+},
+ssd: {
+badge: 'Suporte & Hardware',
+title: 'Troubleshooting de Hardware – SSD M.2',
+subtitle: 'Diagnóstico técnico de falha em armazenamento NVMe/M.2',
+html: `
+<p><strong>Contexto:</strong> Investigação de instabilidade e falha em unidade SSD M.2 para determinar a causa raiz.</p>
+<ul>
+<li><strong>Etapas:</strong> Verificação de reconhecimento no sistema, testes de estabilidade e isolamento da falha de hardware.</li>
+</ul>
+`
+}
+};
+
+// Dados dos Certificados Interativos
+const certsData = {
+nse3: {
+badge: 'Fortinet',
+title: 'Fortinet Certified Fundamentals (NSE 3)',
+subtitle: 'Fundamentos de Cibersegurança e Proteção de Redes',
+issuer: 'Fortinet Training Institute',
+skills: ['Fundamentos de Segurança Cibernética', 'Ameaças e Vetores de Ataque', 'Defesa em Camadas', 'Segurança de Redes'],
+note: 'Destaque importante para vagas de Segurança de Rede, SOC Júnior e Infraestrutura.'
+},
+google_sec: {
+badge: 'Google',
+title: 'Google Cybersecurity',
+subtitle: 'Fundamentos de Segurança da Informação, SIEM, Linux, SQL & Python',
+issuer: 'Google',
+skills: ['Análise de Riscos e Ameaças', 'Redes e Protocolos', 'Linux & Linha de Comando', 'SIEM & Resposta a Incidentes'],
+note: 'Demonstra base prática abrangente do ciclo de defesa e investigação de incidentes.'
+},
+ibsec: {
+badge: 'IBSEC',
+title: 'Boas Práticas de Cibersegurança (Cybersecurity Awareness)',
+subtitle: 'Cultura de Segurança, Prevenção a Fraudes e Proteção de Dados',
+issuer: 'IBSEC – Instituto Brasileiro de Segurança Cibernética',
+skills: ['Cybersecurity Awareness', 'Prevenção a Engenharia Social', 'Boas Práticas Corporativas', 'Proteção de Dados'],
+note: 'Reforça alinhamento com políticas internas, conscientização e governança de segurança.'
+},
+testes: {
+badge: 'Qualidade & Testes',
+title: 'Processos de Teste de Software',
+subtitle: 'Qualidade, Validação de Requisitos e Identificação de Falhas',
+issuer: 'Capacitação Técnica',
+skills: ['Planejamento de Testes', 'Identificação de Bugs e Inconsistências', 'Validação de Fluxos', 'Qualidade Operacional'],
+note: 'Ajuda no olhar metódico para inconsistências em sistemas, redes e processos.'
+},
+excel: {
+badge: 'Análise de Dados',
+title: 'Excel para Análise de Dados',
+subtitle: 'Tratamento de Dados, Planilhas, Indicadores e Apoio à Decisão',
+issuer: 'Capacitação Técnica',
+skills: ['Organização e Limpeza de Dados', 'Fórmulas e Análises', 'Indicadores / KPIs', 'Planilhas Gerenciais'],
+note: 'Complementa muito bem rotinas analíticas, cotações, indicadores e relatórios.'
+},
+desempenho: {
+badge: 'Gestão',
+title: 'Gestão de Desempenho',
+subtitle: 'Acompanhamento de Metas, SLAs, Indicadores e Evolução Contínua',
+issuer: 'Capacitação Profissional',
+skills: ['Acompanhamento de Metas', 'Indicadores de Desempenho', 'Alinhamento de Entregas', 'Melhoria Contínua'],
+note: 'Fortalece visão de SLA, resultado e organização em ambientes corporativos.'
+},
+ia_fin: {
+badge: 'IA & Finanças',
+title: 'IA Aplicada ao Financeiro',
+subtitle: 'Uso de Inteligência Artificial para Análise Financeira e Produtividade',
+issuer: 'Capacitação Profissional',
+skills: ['IA no Fluxo Financeiro', 'Análise de Cenários e Custos', 'Produtividade Analítica', 'Apoio à Decisão'],
+note: 'Conecta com análise de custos, CAPEX/OPEX e produtividade com IA.'
+},
+business: {
+badge: 'Negócios',
+title: 'Foundations of Business & Entrepreneurship',
+subtitle: 'Visão de Negócios, Proposta de Valor e Dinâmica Corporativa',
+issuer: 'Capacitação Profissional',
+skills: ['Visão de Negócio B2B/B2C', 'Geração de Valor', 'Comunicação com Áreas', 'Empreendedorismo'],
+note: 'Amplia a compreensão do impacto da TI e da segurança no negócio como um todo.'
+}
+};
+
+const modal = document.getElementById('info-modal');
+const modalBadge = document.getElementById('modal-badge');
+const modalTitle = document.getElementById('modal-title');
+const modalSubtitle = document.getElementById('modal-subtitle');
+const modalContent = document.getElementById('modal-content');
+
+function openProjectModal(key){
+const data = projectsData[key];
+if (!data) return;
+modalBadge.textContent = data.badge;
+modalTitle.textContent = data.title;
+modalSubtitle.textContent = data.subtitle;
+modalContent.innerHTML = data.html;
+modal.classList.add('open');
+}
+
+function openCertModal(key){
+const cert = certsData[key];
+if (!cert) return;
+modalBadge.textContent = `Certificado • ${cert.badge}`;
+modalTitle.textContent = cert.title;
+modalSubtitle.textContent = `${cert.issuer} — ${cert.subtitle}`;
+
+const skillTags = cert.skills.map((s) => `<span class="tag">${s}</span>`).join('');
+
+modalContent.innerHTML = `
+<div class="cert-card-box">
+<strong>Credencial / Capacitação — Alcindo Gomes Neto</strong>
+<p style="font-size:0.92rem;color:var(--muted);">Instituição / Trilha: ${cert.issuer}</p>
+<p style="font-size:0.92rem;margin-top:8px;">${cert.note}</p>
+</div>
+<p style="font-size:0.92rem;font-weight:700;margin-bottom:8px;">Competências desenvolvidas:</p>
+<div class="tags">${skillTags}</div>
+`;
+modal.classList.add('open');
+}
+
+function closeModal(){
+modal.classList.remove('open');
+}
+
+modal.addEventListener('click', (e) => {
+if (e.target === modal) closeModal();
+});
+
+document.addEventListener('keydown', (e) => {
+if (e.key === 'Escape') closeModal();
+});
+</script>
+
+</body>
+</html>
