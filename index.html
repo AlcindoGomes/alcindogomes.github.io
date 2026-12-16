@@ -3,17 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alcindo Gomes Neto | Cybersecurity Portfolio</title>
+<meta name="description" content="Portfólio de Alcindo Gomes Neto: Segurança Cibernética, SOC/Blue Team, Redes B2B, Infraestrutura e Automação.">
+<title>Alcindo Gomes Neto | Cybersecurity &amp; Network Portfolio</title>
 
 <style>
 :root{
 --bg:#0b1120;
 --card:#020617;
 --text:#e5e7eb;
+--muted:#94a3b8;
 --accent:#38bdf8;
 --border:rgba(56,189,248,0.25);
 --terminal:#000000;
 --terminal-text:#00ff9d;
+--nav-bg:rgba(2,6,23,0.88);
 }
 
 @media (prefers-color-scheme: light){
@@ -21,20 +24,24 @@
 --bg:#f1f5f9;
 --card:#ffffff;
 --text:#020617;
+--muted:#475569;
 --accent:#0284c7;
---border:rgba(2,132,199,0.2);
---terminal:#111;
---terminal-text:#00aa66;
+--border:rgba(2,132,199,0.22);
+--terminal:#0f172a;
+--terminal-text:#00e58b;
+--nav-bg:rgba(255,255,255,0.9);
 }
 }
 
 *{margin:0;padding:0;box-sizing:border-box;}
 
+html{scroll-behavior:smooth;}
+
 body{
 font-family:Arial, Helvetica, sans-serif;
 background:var(--bg);
 color:var(--text);
-line-height:1.6;
+line-height:1.65;
 overflow-x:hidden;
 }
 
@@ -60,347 +67,461 @@ opacity:0.15;
 nav{
 position:sticky;
 top:0;
-background:rgba(2,6,23,0.85);
+z-index:20;
+background:var(--nav-bg);
 backdrop-filter:blur(10px);
-padding:18px;
-text-align:center;
+padding:14px 20px;
 border-bottom:1px solid var(--border);
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+gap:18px;
+font-size:0.95em;
 font-weight:bold;
+}
+
+nav a{
+color:var(--text);
+text-decoration:none;
+transition:0.25s;
+}
+
+nav a:hover{
+color:var(--accent);
 }
 
 header{
 text-align:center;
-padding:70px 20px;
+padding:65px 20px 50px;
+max-width:960px;
+margin:auto;
 }
 
 header h1{
-font-size:2.7em;
+font-size:2.6em;
 color:var(--accent);
-text-shadow:0 0 15px var(--accent);
+text-shadow:0 0 15px rgba(56,189,248,0.45);
 }
 
-header p{
-margin-top:10px;
-font-size:1.2em;
-opacity:0.9;
+header .subtitle{
+margin-top:12px;
+font-size:1.15em;
+opacity:0.95;
+}
+
+.badges{
+margin-top:20px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.badge{
+font-size:0.85em;
+padding:6px 12px;
+border-radius:999px;
+border:1px solid var(--border);
+background:var(--card);
+color:var(--accent);
 }
 
 section{
-max-width:1000px;
+max-width:1040px;
 margin:auto;
-padding:50px 20px;
+padding:45px 20px;
 }
 
 h2{
 border-left:4px solid var(--accent);
 padding-left:12px;
-margin-bottom:20px;
+margin-bottom:22px;
 color:var(--accent);
+font-size:1.5em;
+}
+
+h3{
+color:var(--accent);
+margin-bottom:10px;
+font-size:1.15em;
 }
 
 .grid{
 display:grid;
-gap:25px;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
 }
 
 .card{
 background:var(--card);
-padding:25px;
+padding:24px;
 border-radius:14px;
 border:1px solid var(--border);
 transition:0.3s;
 }
 
 .card:hover{
-transform:translateY(-6px);
-box-shadow:0 0 25px rgba(56,189,248,0.35);
+transform:translateY(-5px);
+box-shadow:0 0 22px rgba(56,189,248,0.28);
 }
 
 .highlight{
 font-size:1.1em;
 font-weight:bold;
 color:var(--accent);
-margin-bottom:15px;
+margin-bottom:6px;
+}
+
+.meta{
+font-size:0.9em;
+color:var(--muted);
+margin-bottom:12px;
+}
+
+ul{
+padding-left:18px;
+}
+
+li{
+margin-bottom:6px;
 }
 
 .project-img{
 width:100%;
+height:180px;
+object-fit:cover;
 border-radius:10px;
-margin-top:15px;
+margin-top:16px;
 border:1px solid var(--border);
-}
-
-.cert-img{
-width:100%;
-max-width:600px;
-display:block;
-margin:20px auto 0 auto;
-border-radius:12px;
-border:2px solid var(--accent);
-box-shadow:0 0 25px rgba(56,189,248,0.6);
 }
 
 .terminal{
 background:var(--terminal);
 color:var(--terminal-text);
 font-family:monospace;
-padding:20px;
+font-size:0.88em;
+padding:16px;
 border-radius:10px;
-margin-top:15px;
+margin:12px 0;
 border:1px solid var(--border);
 overflow-x:auto;
+white-space:pre-wrap;
+}
+
+.contact-link{
+color:var(--accent);
+text-decoration:none;
+font-weight:bold;
+}
+
+.contact-link:hover{
+text-decoration:underline;
 }
 
 footer{
 text-align:center;
-padding:40px;
-opacity:0.7;
+padding:40px 20px 90px;
+opacity:0.8;
+font-size:0.92em;
 }
 
 .whatsapp{
 position:fixed;
 bottom:20px;
 right:20px;
+z-index:30;
 background:#25D366;
-color:white;
-width:60px;
-height:60px;
+color:#ffffff;
+width:58px;
+height:58px;
 border-radius:50%;
 display:flex;
 align-items:center;
 justify-content:center;
-font-size:28px;
+font-size:26px;
 text-decoration:none;
-box-shadow:0 0 15px rgba(0,0,0,0.4);
+box-shadow:0 6px 18px rgba(0,0,0,0.35);
 transition:0.3s;
 }
 
-.whatsapp:hover{transform:scale(1.15);}
+.whatsapp:hover{transform:scale(1.12);}
 </style>
 </head>
 
 <body>
 
-<nav>Cybersecurity Portfolio</nav>
+<nav aria-label="Navegação principal">
+<a href="#objetivo">Objetivo</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#projetos">Projetos</a>
+<a href="#experiencia">Experiência</a>
+<a href="#formacao">Formação &amp; Cursos</a>
+<a href="#contato">Contato</a>
+</nav>
 
 <header>
 <h1>Alcindo Gomes Neto</h1>
-<p>Analista SOC Júnior • Suporte N1 • Blue Team • Monitoramento de Incidentes</p>
+<p class="subtitle">Segurança Cibernética • Análise SOC / Blue Team • Redes B2B &amp; Infraestrutura</p>
+<div class="badges">
+<span class="badge">São Paulo – SP</span>
+<span class="badge">UniFECAF – Segurança Cibernética</span>
+<span class="badge">Fortinet NSE 3 &amp; Google Cybersecurity</span>
+</div>
 </header>
 
-<section>
+<section id="objetivo">
 <h2>Objetivo Profissional</h2>
 <div class="card">
-Atuar como Analista SOC Júnior ou Estagiário em Segurança da Informação, aplicando experiência prática em suporte N1, troubleshooting e análise de tráfego de rede para detecção e resposta a incidentes.
+Atuar na área de Tecnologia da Informação, com foco em <strong>Segurança Cibernética</strong>, <strong>Monitoramento SOC / Blue Team</strong>, <strong>Redes</strong> ou <strong>Infraestrutura e Suporte Técnico</strong>, unindo base prática em telecomunicações B2B, análise de tráfego, troubleshooting e resposta a incidentes.
 </div>
 </section>
 
-<section>
+<section id="habilidades">
 <h2>Habilidades Técnicas</h2>
+<div class="grid">
 <div class="card">
-<strong>Redes:</strong> TCP/IP, DNS, HTTP, ICMP, UDP<br><br>
-<strong>Ferramentas:</strong> Wireshark, tcpdump, Wazuh, Splunk, Security Onion<br><br>
-<strong>Sistemas:</strong> Linux, Windows<br><br>
-<strong>Segurança:</strong> Monitoramento SOC, Análise de Logs, DoS/DDoS, SYN Flood, Força Bruta<br><br>
-<strong>Programação:</strong> Python (Automação de Logs)
+<h3>Redes &amp; Telecomunicações B2B</h3>
+<ul>
+<li>TCP/IP, DNS, HTTP, ICMP, UDP, LAN-to-LAN e Link Dedicado</li>
+<li>Análise de viabilidade técnica, última milha e POPs</li>
+<li>Levantamento de infraestrutura com Google Earth e sistemas internos</li>
+<li>Validação de requisitos para RFPs e análise de CAPEX/OPEX</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Segurança Cibernética &amp; SOC</h3>
+<ul>
+<li>Monitoramento SOC, análise de logs e investigação de incidentes</li>
+<li>Análise de ataques DoS/DDoS, SYN Flood, ICMP Flood e Força Bruta</li>
+<li>Hardening, controle de acesso, boas práticas e gestão de riscos</li>
+<li>Ferramentas: Wireshark, tcpdump, Wazuh, Splunk, Security Onion</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Sistemas, Suporte &amp; Dados</h3>
+<ul>
+<li>Sistemas operacionais Linux e Windows</li>
+<li>Suporte N1, Service Desk, troubleshooting e continuidade operacional</li>
+<li>Python para automação e análise de logs</li>
+<li>Excel para análise de dados e apoio a cotações/indicadores</li>
+</ul>
+</div>
 </div>
 </section>
 
-<section>
+<section id="projetos">
 <h2>Projetos Técnicos</h2>
 <div class="grid">
 
 <div class="card">
-<h3>🌐 Incident Report – ICMP Flood (DoS) | NIST CSF Analysis</h3>
-
-Análise completa de ataque de negação de serviço (DoS) sofrido por empresa de mídia digital, utilizando a metodologia do NIST Cybersecurity Framework (CSF).
-
-<br><br>
-
-<strong>Resumo do Incidente:</strong><br>
-• Ataque ICMP Flood (Ping Flood)<br>
-• Firewall mal configurado permitiu alto volume de tráfego ICMP<br>
-• Rede interna indisponível por 2 horas<br>
-• Interrupção de serviços críticos corporativos<br><br>
-
-<strong>Identificar (Identify):</strong><br>
-• Vulnerabilidade em regra de firewall<br>
-• Ausência de rate limiting<br>
-• Falta de monitoramento ativo<br>
-• Impacto direto na disponibilidade (CIA Triad)<br><br>
-
-<strong>Proteger (Protect):</strong><br>
-• Implementação de Rate Limiting ICMP<br>
-• ACL restritiva<br>
-• Verificação de IP Spoofing<br>
-• Segmentação de rede (VLAN)<br>
-• Política formal de hardening<br><br>
-
-<strong>Detectar (Detect):</strong><br>
-• Implementação de IDS/IPS<br>
-• Monitoramento com SIEM<br>
-• Alertas para tráfego ICMP anormal<br>
-• Análise contínua de logs de firewall<br><br>
-
-<strong>Responder (Respond):</strong><br>
-• Bloqueio imediato do IP malicioso<br>
-• Isolamento de rede afetada<br>
-• Coleta de evidências (logs e pacotes)<br>
-• Atualização de firmware de firewall<br><br>
-
-<strong>Recuperar (Recover):</strong><br>
-• Restauração gradual de serviços<br>
-• Teste de resiliência pós-incidente<br>
-• Simulação de ataque controlado<br>
-• Revisão do plano de resposta a incidentes<br><br>
-
-<strong>Análise Técnica de Tráfego:</strong>
-
-<div class="terminal">
-$ tcpdump -i eth0 icmp
-14:02:11 IP 198.51.100.23 > 192.168.0.10: ICMP echo request
-14:02:11 IP 198.51.100.23 > 192.168.0.10: ICMP echo request
-14:02:11 IP 198.51.100.23 > 192.168.0.10: ICMP echo request
-14:02:12 IP 198.51.100.23 > 192.168.0.10: ICMP echo request
-(Alta taxa de requisições por segundo detectada)
-</div>
-
+<h3>🌐 Incident Report – ICMP Flood (DoS) | NIST CSF</h3>
+<p>Análise completa de ataque de negação de serviço (DoS) sofrido por empresa de mídia digital utilizando o NIST Cybersecurity Framework (CSF).</p>
 <br>
-
-<strong>Resultado:</strong><br>
-Redução significativa da superfície de ataque, fortalecimento da postura de segurança e aumento da maturidade operacional baseada no NIST CSF.
-
-<img class="project-img" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80">
+<strong>Resumo do Incidente:</strong>
+<ul>
+<li>Ataque ICMP Flood (Ping Flood) e regra de firewall permissiva</li>
+<li>Rede interna indisponível por 2 horas com impacto em serviços críticos</li>
+</ul>
+<strong>Fases NIST CSF:</strong>
+<ul>
+<li><strong>Identify:</strong> Falta de rate limiting, ausência de monitoramento ativo e impacto na disponibilidade (CIA Triad)</li>
+<li><strong>Protect:</strong> Rate limiting ICMP, ACL restritiva, prevenção a IP spoofing, VLANs e hardening</li>
+<li><strong>Detect:</strong> IDS/IPS, SIEM, alertas de tráfego ICMP anômalo e análise contínua de logs</li>
+<li><strong>Respond:</strong> Bloqueio do IP de origem, isolamento, coleta de evidências e atualização de firmware</li>
+<li><strong>Recover:</strong> Restauração gradual, testes de resiliência, simulação controlada e revisão do plano de resposta</li>
+</ul>
+<div class="terminal">$ tcpdump -i eth0 icmp
+14:02:11 IP 198.51.100.23 &gt; 192.168.0.10: ICMP echo request
+14:02:11 IP 198.51.100.23 &gt; 192.168.0.10: ICMP echo request
+14:02:12 IP 198.51.100.23 &gt; 192.168.0.10: ICMP echo request
+(Alta taxa de requisições por segundo detectada)</div>
+<strong>Resultado:</strong> Redução da superfície de ataque, fortalecimento da postura de segurança e maior maturidade operacional.
+<img class="project-img" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Visualização de análise de segurança de rede e monitoramento">
 </div>
-  
+
 <div class="card">
 <h3>🛡️ Avaliação de Risco e Hardening de Rede</h3>
-Análise de violação de dados em organização de mídia social e proposta de fortalecimento da segurança.
-<br><br>
-• Identificação de vulnerabilidades críticas<br>
-• Senha padrão administrativa exposta<br>
-• Ausência de autenticação multifator (MFA)<br>
-• Compartilhamento de credenciais entre funcionários<br>
-• Firewall sem regras de filtragem<br><br>
-<strong>Medidas de Hardening Implementadas:</strong><br>
-• Princípio do menor privilégio (Least Privilege)<br>
-• Implementação de MFA<br>
-• Política de senhas fortes e rotação periódica<br>
-• Configuração de regras de firewall (filtragem de portas)<br>
-• Monitoramento contínuo de tráfego<br><br>
-Resultado: Redução da superfície de ataque e fortalecimento da postura de segurança da organização.
-<img class="project-img" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80">
-</div>  
-  
+<p>Análise de violação de dados em organização de mídia social e plano de fortalecimento da segurança.</p>
+<br>
+<strong>Vulnerabilidades Identificadas:</strong>
+<ul>
+<li>Senha padrão administrativa exposta e ausência de MFA</li>
+<li>Compartilhamento de credenciais e firewall sem filtragem adequada</li>
+</ul>
+<strong>Medidas de Hardening:</strong>
+<ul>
+<li>Princípio do menor privilégio (Least Privilege) e implementação de MFA</li>
+<li>Política de senhas fortes, rotação periódica e filtragem de portas no firewall</li>
+<li>Monitoramento contínuo de tráfego e eventos</li>
+</ul>
+<strong>Resultado:</strong> Redução significativa da superfície de ataque e maior proteção de contas e perímetro.
+<img class="project-img" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Infraestrutura e hardening de segurança da informação">
+</div>
+
 <div class="card">
-<h3>🔥 Incident Response – Ataque de Força Bruta + Malware Injection</h3>
-Investigação completa de comprometimento de servidor web após ataque de força bruta.
-<br><br>
-• Exploração de senha padrão administrativa<br>
-• Inserção de JavaScript malicioso<br>
-• Download de executável fraudulento<br>
-• Redirecionamento DNS para domínio malicioso<br>
-• Análise de tráfego DNS e HTTP com tcpdump<br>
-• Recomendação: Lockout + 2FA + Política de Senhas
-<img class="project-img" src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1000&q=80">
+<h3>🔥 Incident Response – Força Bruta + Malware Injection</h3>
+<p>Investigação de comprometimento em servidor web após tentativa de acesso não autorizado.</p>
+<br>
+<ul>
+<li>Exploração de senha padrão administrativa</li>
+<li>Inserção de JavaScript malicioso e tentativa de download de executável fraudulento</li>
+<li>Redirecionamento DNS para domínio malicioso</li>
+<li>Análise de tráfego DNS e HTTP com <code>tcpdump</code></li>
+<li><strong>Mitigação:</strong> Bloqueio por tentativas (lockout), MFA e política rigorosa de senhas</li>
+</ul>
+<img class="project-img" src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Análise de ameaças e resposta a incidentes">
 </div>
 
 <div class="card">
 <h3>🚨 Análise de Ataque SYN Flood (DoS)</h3>
-Investigação técnica de ataque de negação de serviço com alto volume de pacotes SYN.
-<br><br>
-• Identificação de conexões TCP semiabertas<br>
-• Análise do Three-Way Handshake incompleto<br>
-• Mitigação com SYN Cookies
-<img class="project-img" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80">
+<p>Investigação técnica de ataque de negação de serviço com alto volume de pacotes SYN.</p>
+<br>
+<ul>
+<li>Identificação de conexões TCP semiabertas</li>
+<li>Análise do Three-Way Handshake incompleto</li>
+<li>Mitigação com SYN Cookies e ajustes de rede</li>
+</ul>
+<img class="project-img" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Topologia e tráfego de rede corporativa">
 </div>
 
 <div class="card">
-<h3>📄 Incident Report – Falha DNS</h3>
-Análise de tráfego com tcpdump.
-<div class="terminal">
-$ tcpdump -i eth0 port 53
-13:24:32 IP 192.51.100.15 > 203.0.113.2.domain: A? yummyrecipesforme.com
-13:24:36 IP 203.0.113.2 > 192.51.100.15: ICMP udp port 53 unreachable
-</div>
-Diagnóstico: ICMP Port Unreachable impedindo resolução DNS.
+<h3>📄 Incident Report – Falha de Resolução DNS</h3>
+<p>Diagnóstico de falha na resolução de nomes a partir de captura de pacotes.</p>
+<div class="terminal">$ tcpdump -i eth0 port 53
+13:24:32 IP 192.51.100.15 &gt; 203.0.113.2.domain: A? yummyrecipesforme.com
+13:24:36 IP 203.0.113.2 &gt; 192.168.0.15: ICMP udp port 53 unreachable</div>
+<strong>Diagnóstico:</strong> Retorno <em>ICMP Port Unreachable</em> impedindo a resolução DNS na porta 53/UDP.
 </div>
 
 <div class="card">
-<h3>🔎 Laboratório de SIEM</h3>
-Implementação com Wazuh, Splunk e Security Onion.
-<img class="project-img" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=80">
+<h3>🔎 Laboratório de SIEM &amp; Monitoramento</h3>
+<p>Ambiente prático para centralização de logs, correlação de eventos e detecção de anomalias.</p>
+<br>
+<ul>
+<li>Implementação e testes com Wazuh, Splunk e Security Onion</li>
+<li>Análise de alertas, telemetria e investigação de eventos de segurança</li>
+</ul>
+<img class="project-img" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Monitoramento de logs e laboratório SIEM">
 </div>
 
 <div class="card">
 <h3>🐍 Automação com Python</h3>
-Scripts para análise automatizada de logs.
-<img class="project-img" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1000&q=80">
+<p>Scripts desenvolvidos para agilizar a leitura, filtragem e organização de registros e dados operacionais.</p>
+<br>
+<ul>
+<li>Automação de tarefas repetitivas e análise estruturada de logs</li>
+<li>Padronização de saídas e apoio à produtividade técnica</li>
+</ul>
+<img class="project-img" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Código Python para automação e análise">
 </div>
 
 <div class="card">
-<h3>💽 Troubleshooting SSD M.2</h3>
-Diagnóstico técnico de falha de hardware.
-<img class="project-img" src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=80">
+<h3>💽 Troubleshooting de Hardware – SSD M.2</h3>
+<p>Diagnóstico técnico de falha em unidade de armazenamento NVMe/M.2 e recuperação operacional.</p>
+<br>
+<ul>
+<li>Verificação de detecção, estabilidade de leitura/escrita e saúde do disco</li>
+<li>Isolamento de falha de hardware e validação pós-diagnóstico</li>
+</ul>
+<img class="project-img" src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Hardware de computador e diagnóstico técnico">
 </div>
 
 </div>
 </section>
 
-<section>
+<section id="experiencia">
 <h2>Experiência Profissional</h2>
+<div class="grid">
 
 <div class="card">
-<div class="highlight">Drogaria Carrefour — Suporte Operacional N1 (2024 - Atual)</div>
-• Atendimento e resolução de incidentes em sistemas internos<br>
-• Registro e priorização de chamados<br>
-• Suporte técnico direto a usuários
+<div class="highlight">Algar Telecom S/A — Analista de Suporte a Vendas I</div>
+<div class="meta">Abril/2026 – Atual • Telecomunicações B2B</div>
+<ul>
+<li>Análise de viabilidade técnica para Link Dedicado e LAN-to-LAN</li>
+<li>Levantamento de infraestrutura de última milha, POPs e disponibilidade de rede</li>
+<li>Uso de Google Earth e sistemas internos para análise de infraestrutura</li>
+<li>Identificação de inconsistências, troubleshooting técnico e validação de requisitos para RFPs</li>
+<li>Interface com Engenharia, Implantação e Vendas no acompanhamento de demandas e SLAs</li>
+<li>Elaboração de cotações e análises de CAPEX/OPEX</li>
+</ul>
 </div>
-
-<div class="card" style="margin-top:20px;">
-<div class="highlight">McDonald's — Operação de Sistemas (2023 - 2024)</div>
-• Operação de sistemas em ambiente de alta demanda<br>
-• Identificação e resolução de falhas
-</div>
-
-</section>
-
-<section>
-<h2>Certificações</h2>
 
 <div class="card">
-<div class="highlight">IBSEC – Boas Práticas de Cibersegurança</div>
+<div class="highlight">Drogaria Carrefour — Atendente de Farmácia (Suporte Operacional e PDV)</div>
+<div class="meta">Fevereiro/2024 – Março/2026</div>
+<ul>
+<li>Suporte aos usuários em sistemas internos e PDV com resolução de falhas operacionais</li>
+<li>Registro, conferência de informações e apoio ao tratamento de incidentes</li>
+<li>Continuidade de processos em ambiente de alta demanda</li>
+</ul>
 </div>
 
-<div class="card" style="margin-top:20px;">
-<div class="highlight">Fortinet NSE 1</div>
-Fundamentos de Segurança de Redes.
+<div class="card">
+<div class="highlight">McDonald's — Atendente de Restaurante 190</div>
+<div class="meta">Setembro/2023 – Fevereiro/2024</div>
+<ul>
+<li>Atendimento ao público e operação de sistemas de atendimento e vendas</li>
+<li>Identificação e resolução de falhas operacionais seguindo processos e controles internos</li>
+<li>Atuação em ambiente de alta demanda com foco em agilidade e organização</li>
+</ul>
 </div>
 
-<div class="card" style="margin-top:20px;">
-<div class="highlight">Google Cybersecurity Certificate (Em andamento)</div>
-Formação prática em SOC e SIEM.
 </div>
-
 </section>
 
-<section>
+<section id="formacao">
+<h2>Formação Acadêmica, Certificações &amp; Cursos</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Formação Acadêmica</h3>
+<ul>
+<li><strong>Segurança Cibernética</strong> — Centro Universitário UniFECAF (2025 – 2027 • 3º semestre)</li>
+<li><strong>Ensino Médio Completo</strong> — E.E. Fernão Dias Paes (Jan/2018 – Jan/2020)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Certificações &amp; Segurança</h3>
+<ul>
+<li><strong>Fortinet Certified Fundamentals (NSE 3)</strong></li>
+<li><strong>Google Cybersecurity</strong></li>
+<li><strong>Boas Práticas de Cibersegurança (Cybersecurity Awareness)</strong> — IBSEC</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Cursos Complementares &amp; Idiomas</h3>
+<ul>
+<li>Processos de Teste de Software</li>
+<li>Excel para Análise de Dados</li>
+<li>Gestão de Desempenho &amp; IA Aplicada ao Financeiro</li>
+<li>Foundations of Business &amp; Entrepreneurship</li>
+<li><strong>Idiomas:</strong> Inglês (Básico) • Espanhol (Básico)</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="contato">
 <h2>Contato</h2>
 <div class="card">
-📍 São Paulo – SP<br><br>
-📧 alcindogomes250@gmail.com<br><br>
-🔗 linkedin.com/in/alcindogomesneto
+<p><strong>Localização:</strong> São Paulo – SP (Campo Limpo)</p>
+<p><strong>E-mail:</strong> <a class="contact-link" href="mailto:alcindogomes250@gmail.com">alcindogomes250@gmail.com</a></p>
+<p><strong>LinkedIn:</strong> <a class="contact-link" href="https://www.linkedin.com/in/alcindogomesneto" target="_blank" rel="noopener noreferrer">linkedin.com/in/alcindogomesneto</a></p>
+<p><strong>Portfólio:</strong> <a class="contact-link" href="https://alcindogomes.github.io/" target="_blank" rel="noopener noreferrer">alcindogomes.github.io</a></p>
 </div>
 </section>
 
 <footer>
-© 2025 — Alcindo Gomes Neto | Cybersecurity Portfolio
+© 2026 — Alcindo Gomes Neto | Cybersecurity &amp; Network Portfolio
 </footer>
 
-<a class="whatsapp" href="https://wa.me/5511976311017" target="_blank">💬</a>
+<a class="whatsapp" href="https://wa.me/5511976311017" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">💬</a>
 
 </body>
 </html>
-
-
